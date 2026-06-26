@@ -7,3 +7,9 @@ This is a sketch of the hardware configuration.
 1. PCA9685 is connected to the steering servo and the electronic speed control (ESC)
 1. The NiMH that normally powered the entire truck is connected to the ESC and powers the ESC, drive motor, and steering servo.
 ![Hardware_Layout](https://github.com/gladish/autobus/blob/main/docs/images/rpi5_rc_car_power_and_camera_diagram.png "Hardware Layout")
+
+## Battery
+![Batter_Pack](https://github.com/gladish/autobus/blob/main/docs/images/battery_powered_pi.png)
+
+## Camera
+![Camera_Front](https://github.com/gladish/autobus/blob/main/docs/images/rpi_mounted_camera.png)
