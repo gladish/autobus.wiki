@@ -1,0 +1,1 @@
+![Network_Topology](https://github.com/gladish/autobus/blob/main/docs/images/bus_tailscale_network_diagram.png)
