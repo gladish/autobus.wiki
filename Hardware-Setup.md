@@ -13,3 +13,6 @@ This is a sketch of the hardware configuration.
 
 ## Camera
 ![Camera_Front](https://github.com/gladish/autobus/blob/main/docs/images/rpi_mounted_camera.png)
+
+## Servo Driver
+![Servo_Driver](https://github.com/gladish/autobus/blob/main/docs/images/servo_driver.png)
