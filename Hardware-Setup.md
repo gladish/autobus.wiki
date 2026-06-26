@@ -1,0 +1,9 @@
+# Hardware Layout
+This is a sketch of the hardware configuration.
+
+1. Official Raspberry Pi v3 camera module connected vis CSI to Pi5.
+1. Pi5 powered by Anker USB batter back.
+1. PCA9685 attached to Pi5 via i2c for servo control. This board can control up to 16 servos.
+1. PCA9685 is connected to the steering servo and the electronic speed control (ESC)
+1. The NiMH that normally powered the entire truck is connected to the ESC and powers the ESC, drive motor, and steering servo.
+![Hardware_Layout](https://github.com/gladish/autobus/blob/main/docs/images/rpi5_rc_car_power_and_camera_diagram.png "Hardware Layout")
