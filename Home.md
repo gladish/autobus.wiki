@@ -4,9 +4,7 @@ Welcome to the Autobus project wiki.
 
 Autobus is an effort to convert a Tamiya King Yellow 6x6 RC bus into a fully autonomous vehicle platform built around a Raspberry Pi 5, onboard camera, and servo control hardware.
 
-## Purpose of this wiki
-
-This wiki is for material that does not belong in the README or issue tracker, including:
+## Table of Contents
 
 - planning notes
 - architecture decisions
